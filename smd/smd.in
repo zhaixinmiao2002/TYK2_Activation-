@@ -1,6 +1,6 @@
 &cntrl
 imin=0, ntx=5, irest=1,
-  nstlim=25000000, dt=0.002,
+  nstlim=1500000, dt=0.002,
   ntt=3, gamma_ln=2.0, temp0=300.0,
   ntc=2, ntf=2, 
   cut=8.0,
@@ -8,4 +8,5 @@ imin=0, ntx=5, irest=1,
   plumedfile='plumed.dat',
   ntwx=1000, ntwr=5000, ntwv=0,
 &end
+
 
