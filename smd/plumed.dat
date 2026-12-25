@@ -1,5 +1,5 @@
-ligand: GROUP ATOMS=13660-17988
-anchor: GROUP ATOMS=1-13659
+ligand: GROUP ATOMS=13556-18070
+anchor: GROUP ATOMS=1-13555
 
 ligand_center: CENTER ATOMS=ligand
 anchor_center: CENTER ATOMS=anchor
@@ -10,15 +10,16 @@ MOVINGRESTRAINT ...
     LABEL=smd
     ARG=distance
     STEP0=0
-    AT0=2.890      # ✅ 改为实际初始距离（0.880 nm）
-    KAPPA0=80    # ✅ 合理KAPPA（2000，典型SMD范围）
-    STEP1=150000   # ✅ 总步数10万步（0.2 ps/步 → 总时长20,000 ps=20 ns）
-    AT1=7.890      # ✅ 只拉2.0 nm（0.880→2.880 nm），速度慢
-    KAPPA1=80    # ✅ 前后KAPPA一致
+    AT0=2.890  
+    KAPPA0=1000  
+    STEP1=1000000 
+    AT1=7.890     
+    KAPPA1=1000    
 ... MOVINGRESTRAINT
 
 PRINT ...
-    STRIDE=500    # 输出步长1000，数据更密
-    ARG=distance,smd.force2,smd.bias
-    FILE=atp_bound_80_5nm_2.force
+    STRIDE=500
+    ARG=*
+    FILE=12_jak1_apo_free_new_1000_5nm_5.force
 ... PRINT
+
